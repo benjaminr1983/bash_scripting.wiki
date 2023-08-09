@@ -1,0 +1,21 @@
+#+title: Home
+#+author: Benjamin Reinicke
+
+* What is Bash?
+The Name means *B* ourne  *A* gain  *SH* ell. It is the command line interpreter of the terminal. It is used by the User or System via the Terminal, it allows the User to interact with the kernel, execute commands, navigating directories and changing of files.
+
+* What are applications of Bash Scripting?
+Where can Bash be applicated? Basically everything you do via the terminal is using Bash. Yet the focus of this tutorial is the usage in form of basic scripts.
+
+- day to day operations
+- automate tasks
+- packaging | installation of software
+- cloud automation
+- cloning systems 
+- creating cloud images
+- database migration 
+- system monitoring
+- automating the build process
+- running files
+- linking various programs using pipes and filters
+- scheduling and executing system tasks
