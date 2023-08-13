@@ -1,4 +1,3 @@
-#+title: Home
 #+author: Benjamin Reinicke
 
 * What is Bash?
@@ -10,12 +9,17 @@ Where can Bash be applicated? Basically everything you do via the terminal is us
 - day to day operations
 - automate tasks
 - packaging | installation of software
-- cloud automation
 - cloning systems 
-- creating cloud images
-- database migration 
 - system monitoring
 - automating the build process
 - running files
 - linking various programs using pipes and filters
 - scheduling and executing system tasks
+
+* additionnal Ressources
+- [[https:://www.gnu.org/software/bash/manual/bash.html][bash manual]]
+- [[https://www.youtube.com/watch?v=2733cRPudvI&list=PLT98CRl2KxKGj-VKtApD8-zCqSaN2mD4w][linux tv course]]
+- [[https://learning.edx.org/course-v1:IITBombayX+Linux101.1x+2T2021/home][edx course]]
+
+* Tip
+My general tip for using Bash-scripting is the following everything that is being done locally use Bash -scripts as this is the reason Bash was created for. For networking for cloud administration/provisioning/deployment there are better alternatives. They are sometimes using Bash functionalities but not Bash-scripts.
