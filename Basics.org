@@ -1,0 +1,16 @@
+#+author: Benjamin Reinicke
+
+* General
+** Editor
+
+* Programs
+** list
+** cat
+** wordcount
+** make directory
+** echo or printf
+** links
+** pipe
+** permission
+** ownership
+* Error Codes
