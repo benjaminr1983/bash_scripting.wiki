@@ -1,7 +1,40 @@
 #+author: Benjamin Reinicke
 
 * General
+Before we start scripting we need to determine which Editor we are going to use in order to write the scrupts. You can use the terminal Emulator to run single commands. Popular Terminal Emulators are *Alacritty, Terminator, etc.*.
+
 ** Editor
+The choice of the Editors depends greatly on your existing experience with linux. In my opinion you have 3 options, 2 editors and emacs. You can choose your Editor permanently by adding/replacing.
+
+#+begin_src shell
+  export EDITOR='<editor_name>'
+  export VISUAL='<editor_name>'
+#+end_src
+
+*** Vim
+Vim has a steap learning curve and utilises *modes* pretty extensively. Once you have gotten used to the way vim works usually you do not want to use another editor as it increases your productivity very strongly.
+
+**** important commands
+| command | purpose                     |
+|---------+-----------------------------|
+| :q      | quit file                   |
+| :w      | save/write changes to file  |
+| i       | enter edit mode             |
+| <ESC>   | exit mode                   |
+| '^'     | go to beginning of the line |
+| '$'     | go to the end of the line   |
+| b       | go to the previous word     |
+| w       | go to the next word         |
+| y       | copy/yank current word      |
+| yy      | copy/yank current line      |
+| p       | paste                       |
+| d       | delete marked text          |
+| x       | cut marked text             |
+| '/'     | search string               |
+
+*** Emacs
+*** Nano
+
 
 * Programs
 ** list
